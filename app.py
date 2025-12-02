@@ -35,9 +35,9 @@ FRAMERATE_BY_FOOTAGE = {
 }
 
 # Paths
-VIDEO_PATH = r"D:\Work\Python\Insurance\archive\Datasets\user_data\home_inspection_video2.mp4"
+#VIDEO_PATH = r"D:\Work\Python\Insurance\archive\Datasets\user_data\home_inspection_video2.mp4"
 
-INSPECTION_JSON_PATH = r"D:\Work\Python\Insurance\archive\Datasets\examples\example2\example2.json"
+#INSPECTION_JSON_PATH = r"D:\Work\Python\Insurance\archive\Datasets\examples\example2\example2.json"
 
 with open(INSPECTION_JSON_PATH, "r", encoding="utf-8") as f:
     inspection_data = json.load(f)
